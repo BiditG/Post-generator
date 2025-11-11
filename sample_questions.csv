@@ -1,0 +1,4 @@
+id,question,option_a,option_b,option_c,option_d,answer,caption
+1,What is the capital of France?,Paris,Berlin,Madrid,Rome,A,Geography quiz
+2,Which planet is known as the Red Planet?,Venus,Saturn,Mars,Jupiter,C,Space trivia
+3,Which language is primarily used for Android app development?,Java,Swift,Python,Ruby,A,Programming
